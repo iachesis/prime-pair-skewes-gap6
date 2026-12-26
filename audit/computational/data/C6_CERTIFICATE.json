@@ -1,0 +1,114 @@
+{
+  "schema": "audit-002-e1-c6-certificate-v1",
+  "status": "PASS",
+  "normalization": "C6 = 4 * Ctp",
+  "identity": "Ctp = product over primes p > 2 of (1 - 1/(p-1)^2)",
+  "initial_parameters": {
+    "K": 72,
+    "T": 128,
+    "arb_precision_bits": 256
+  },
+  "final_parameters": {
+    "K": 72,
+    "T": 128,
+    "arb_precision_bits": 256
+  },
+  "dependency_identities": {
+    "flint": {
+      "version": "3.6.0",
+      "commit": "8d5454b96761fafe4d5a9da76a369a602f500f49",
+      "tree": "18d57417a96227b27dd5336881403dee6fdc851b",
+      "release_archive_sha256": "b95e2c7792f5eea4a1c8d2d42c4098434756832e57a094b295eb5dfdc9b4c36b"
+    },
+    "mpfr": {
+      "version": "4.2.2",
+      "archive_sha256": "b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01"
+    },
+    "gmp": {
+      "version": "6.3.0",
+      "archive_sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+    }
+  },
+  "outer_tail_enclosure": {
+    "lower": {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    "upper_rational": {
+      "numerator": "29514790517935282585600",
+      "denominator": "4933719500341679196192992384575208379"
+    }
+  },
+  "aggregate_inner_tail_enclosure": {
+    "lower": {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    "upper_rational": {
+      "numerator": "227472881875524163743291904974499777977178617530562321259130973978203518309541181436671810231214638224283684869373280050907191508681324394037707382310084329342832525710114292018266737871884478789624566159743843128363471769403328139715559698019658314369568340378810558093878409076319788802874246293514176046613146917247322375225628972677385593384395588574003049190534155620928474056317958768147659295021594528302280204694467062022142964740372954470803584795301111717927841511975548449658767195439021005219932879253287429",
+      "denominator": "547216392750349249036595660733550658456792327846123803232829330326445775575830525358664955082948390351664973975647260107388152260459358399922325489826209597704877454476879586969315805335249129700290842588164696234843819290045904976774925782710937437615540194193689995163760053803563158463436498733686605894677117489573782654258816039923020376511088924757600722606415876202751178976340277491528353016935911830065743548870969254823915809451341499390866747927992628576362385213211295455482986785591081932884260193333855508172653488985079808000"
+    }
+  },
+  "log_Ctp_enclosure": {
+    "lower": {
+      "numerator": "-96170030919960978699255365399828049637860634666320864448032775336158839946129",
+      "exponent2": "-257"
+    },
+    "upper": {
+      "numerator": "-96170030919959593302398508414298028552723820806760158935142907124429238287249",
+      "exponent2": "-257"
+    },
+    "width": {
+      "numerator": "1385396856856985530021085136813859560705512889868211729601658880",
+      "exponent2": "-257"
+    }
+  },
+  "Ctp_enclosure": {
+    "lower": {
+      "numerator": "199521666075239595394031",
+      "exponent2": "-78"
+    },
+    "upper": {
+      "numerator": "199521666075240788984599",
+      "exponent2": "-78"
+    },
+    "width": {
+      "numerator": "1193590568",
+      "exponent2": "-78"
+    }
+  },
+  "C6_enclosure": {
+    "lower": {
+      "numerator": "199521666075239595394029",
+      "exponent2": "-76"
+    },
+    "upper": {
+      "numerator": "199521666075240788984601",
+      "exponent2": "-76"
+    },
+    "width": {
+      "numerator": "1193590572",
+      "exponent2": "-76"
+    }
+  },
+  "width_le_2^-40": true,
+  "self_tests": {
+    "mobius_values": true,
+    "M_k_schedule": true,
+    "zeta_minus_one_positive": true,
+    "ordered_arb_intervals": true,
+    "exact_dyadic_ordering": true,
+    "outer_tail_monotone_in_K": true,
+    "inner_tail_monotone_in_T": true,
+    "increased_precision_overlap": true
+  },
+  "refinements": [],
+  "source_identity": {
+    "source_path": "evidence/audit-002/src/certify_c6.cpp",
+    "implementation": "fresh E1 Arb implementation; exact rational coefficients and tails",
+    "reproduction_command": "clang++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -I.build/audit-002/install/flint/include -I.build/audit-002/install/mpfr/include -I.build/audit-002/install/gmp/include evidence/audit-002/src/certify_c6.cpp -L.build/audit-002/install/flint/lib -L.build/audit-002/install/mpfr/lib -L.build/audit-002/install/gmp/lib -lflint -lmpfr -lgmp -lm -pthread -o .build/audit-002/bin/certify_c6_arb && .build/audit-002/bin/certify_c6_arb",
+    "input_files": []
+  },
+  "historical_decimal_consumed": false,
+  "historical_code_consumed": false
+}

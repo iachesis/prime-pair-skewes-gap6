@@ -1,0 +1,67 @@
+{
+  "schema": "audit-002-e4-boundary-v1",
+  "status": "PASS",
+  "accepted_e1": {
+    "c6_certificate_fnv1a64": "10414932102875500293",
+    "c6_crosscheck_fnv1a64": "13459192912060534595",
+    "c6_lower": {
+      "numerator": "199521666075239595394029",
+      "exponent2": "-76"
+    },
+    "c6_upper": {
+      "numerator": "199521666075240788984601",
+      "exponent2": "-76"
+    }
+  },
+  "accepted_e2": {
+    "final_boundary_fnv1a64": "7036153459347989764",
+    "final_boundary_schema": "audit-002-e2-final-boundary-v1",
+    "previous_global_lower_member": "349018493563",
+    "previous_global_cumulative_count": "1416008995",
+    "last_global_lower_member": "349018493647",
+    "last_global_cumulative_count": "1416008996",
+    "final_total_pair_count": "1416008996"
+  },
+  "accepted_e3": {
+    "manifest_fnv1a64": "5134026228928269359",
+    "manifest_schema": "audit-002-e3-minimality-v1",
+    "candidate_S": "349018493647",
+    "prior_event_coverage_count": "1416008995"
+  },
+  "boundary_values": {
+    "previous_lower": "349018493563",
+    "previous_upper": "349018493569",
+    "candidate_lower": "349018493647",
+    "candidate_upper": "349018493653"
+  },
+  "four_prime_pass": true,
+  "local_adjacency": {
+    "lower_exclusive": "349018493563",
+    "upper_exclusive": "349018493647",
+    "tested_lower_member_count": "83",
+    "intervening_pair6_count": "0",
+    "pass": true
+  },
+  "boundary_discrepancy": {
+    "predecessor_strict_negative": true,
+    "candidate_strict_positive": true,
+    "arb_precision_bits": "256",
+    "arb_mpfr_overlap": true,
+    "predecessor_arb_D": {
+      "lower_num": "-5576456348635229089031082436687593820163243440991162712612994105447",
+      "lower_exp": "-224",
+      "upper_num": "-5576227972689930073245597667456771163092082552331543191659768536310",
+      "upper_exp": "-224"
+    },
+    "candidate_arb_D": {
+      "lower_num": "12918015094970624698587796559683010570038009766292290685900307434329",
+      "lower_exp": "-224",
+      "upper_num": "12918243470915974357050906686422510733250387191239210136408481510077",
+      "upper_exp": "-224"
+    }
+  },
+  "boundary_prime_scan_rows": "4",
+  "historical_inputs_read": false,
+  "e5_performed": false,
+  "unresolved_count": "0"
+}

@@ -1,0 +1,89 @@
+name = "gap6"
+version = "0.1.0"
+defaultTargets = ["Gap6"]
+
+[[lean_lib]]
+name = "Gap6"
+srcDir = "lean"
+
+# Execution-only roots follow Gap6 so their more specific module ownership
+# wins; no semantic or Mathlib module is declared here.
+[[lean_lib]]
+name = "Gap6Execution"
+srcDir = "lean"
+roots = ["Gap6.Execution.Types", "Gap6.Execution.Sieve", "Gap6.Execution.ChunkData", "Gap6.Execution.ChunkRuntime", "Gap6.Execution.ChunkChecks", "Gap6.Execution.ChunkCheckSurface", "Gap6.Execution.BasePrimeTable", "Gap6.Execution.Kernel"]
+globs = ["Gap6.Execution.Types", "Gap6.Execution.Sieve", "Gap6.Execution.ChunkData", "Gap6.Execution.ChunkRuntime", "Gap6.Execution.ChunkChecks", "Gap6.Execution.ChunkCheckSurface", "Gap6.Execution.BasePrimeTable", "Gap6.Execution.Kernel"]
+precompileModules = true
+
+# Production checks use separate roots. The execution kernel remains a shared
+# Mathlib-free vehicle while each chunk has its own named native boundary.
+[[lean_lib]]
+name = "Gap6R2Execution"
+srcDir = "lean"
+roots = [
+  "Gap6.Execution.R2Prod.Chunk0Check",
+  "Gap6.Execution.R2Prod.Chunk1Check",
+  "Gap6.Execution.R2Prod.Chunk2Check",
+  "Gap6.Execution.R2Prod.Chunk3Check",
+  "Gap6.Execution.R2Prod.Chunk4Check",
+  "Gap6.Execution.R2Prod.Chunk5Check",
+  "Gap6.Execution.R2Prod.Chunk6Check",
+  "Gap6.Execution.R2Prod.Chunk7Check",
+  "Gap6.Execution.R2Prod.Chunk8Check",
+  "Gap6.Execution.R2Prod.Chunk9Check",
+  "Gap6.Execution.R2Prod.Chunk10Check",
+  "Gap6.Execution.R2Prod.Chunk11Check",
+  "Gap6.Execution.R2Prod.Chunk12Check",
+  "Gap6.Execution.R2Prod.Chunk13Check",
+  "Gap6.Execution.R2Prod.Chunk14Check",
+  "Gap6.Execution.R2Prod.Chunk15Check",
+  "Gap6.Execution.R2Prod.Chunk16Check",
+  "Gap6.Execution.R2Prod.Chunk17Check",
+  "Gap6.Execution.R2Prod.Chunk18Check",
+]
+globs = [
+  "Gap6.Execution.R2Prod.Chunk0Check",
+  "Gap6.Execution.R2Prod.Chunk1Check",
+  "Gap6.Execution.R2Prod.Chunk2Check",
+  "Gap6.Execution.R2Prod.Chunk3Check",
+  "Gap6.Execution.R2Prod.Chunk4Check",
+  "Gap6.Execution.R2Prod.Chunk5Check",
+  "Gap6.Execution.R2Prod.Chunk6Check",
+  "Gap6.Execution.R2Prod.Chunk7Check",
+  "Gap6.Execution.R2Prod.Chunk8Check",
+  "Gap6.Execution.R2Prod.Chunk9Check",
+  "Gap6.Execution.R2Prod.Chunk10Check",
+  "Gap6.Execution.R2Prod.Chunk11Check",
+  "Gap6.Execution.R2Prod.Chunk12Check",
+  "Gap6.Execution.R2Prod.Chunk13Check",
+  "Gap6.Execution.R2Prod.Chunk14Check",
+  "Gap6.Execution.R2Prod.Chunk15Check",
+  "Gap6.Execution.R2Prod.Chunk16Check",
+  "Gap6.Execution.R2Prod.Chunk17Check",
+  "Gap6.Execution.R2Prod.Chunk18Check",
+  "Gap6.Execution.R2Prod.Generated.Chunk0",
+  "Gap6.Execution.R2Prod.Generated.Chunk1",
+  "Gap6.Execution.R2Prod.Generated.Chunk2",
+  "Gap6.Execution.R2Prod.Generated.Chunk3",
+  "Gap6.Execution.R2Prod.Generated.Chunk4",
+  "Gap6.Execution.R2Prod.Generated.Chunk5",
+  "Gap6.Execution.R2Prod.Generated.Chunk6",
+  "Gap6.Execution.R2Prod.Generated.Chunk7",
+  "Gap6.Execution.R2Prod.Generated.Chunk8",
+  "Gap6.Execution.R2Prod.Generated.Chunk9",
+  "Gap6.Execution.R2Prod.Generated.Chunk10",
+  "Gap6.Execution.R2Prod.Generated.Chunk11",
+  "Gap6.Execution.R2Prod.Generated.Chunk12",
+  "Gap6.Execution.R2Prod.Generated.Chunk13",
+  "Gap6.Execution.R2Prod.Generated.Chunk14",
+  "Gap6.Execution.R2Prod.Generated.Chunk15",
+  "Gap6.Execution.R2Prod.Generated.Chunk16",
+  "Gap6.Execution.R2Prod.Generated.Chunk17",
+  "Gap6.Execution.R2Prod.Generated.Chunk18",
+]
+precompileModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"

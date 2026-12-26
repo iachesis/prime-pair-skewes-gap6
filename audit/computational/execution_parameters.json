@@ -1,0 +1,35 @@
+{
+  "schema": "gap6-audit002-public-parameters-v1",
+  "stage": "Audit 002 E0",
+  "status": "PASS",
+  "projection_note": "Public projection of the accepted E0 parameter record. Benchmark measurements, resource projections, checkpoint procedure, and private execution operations are omitted.",
+  "processes": 1,
+  "primesieve_threads": 1,
+  "target_scale_upper_bound": 349018493647,
+  "ownership": {
+    "lower_member_range": "[L,R)",
+    "generated_prime_range": "[L,R+6), implemented as inclusive [L,R+5]",
+    "emission_rule": "emit only p with L <= p < R",
+    "audit_origin": 2,
+    "audit_block_width": 16777216,
+    "generator_chunk_width": 134217728,
+    "alignment_rule": "generator chunks are [2 + k*2^27, 2 + (k+1)*2^27) and audit blocks are [2 + k*2^24, 2 + (k+1)*2^24), intersected with the final domain; one complete 2^27 chunk contains eight complete audit blocks"
+  },
+  "integer_envelope": {
+    "Q": "18446744073709551616",
+    "Q_definition": "2^64",
+    "intermediate_type": "unsigned __int128",
+    "envelope_result_type": "__int128_t",
+    "checked_conversions": true,
+    "certificate_decimal_fields": [
+      "Q",
+      "j",
+      "M",
+      "Emax"
+    ]
+  },
+  "source_record": {
+    "original_sha256": "a8ab6f777c439947fc7257fe5e40257b217cc01d8a2b80b4d9fe8107bc2fdf05",
+    "original_fnv1a64": "7474221334306835076"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "audit-002-e2-final-boundary-v1",
+  "status": "PASS",
+  "domain": {
+    "lower": "2",
+    "upper_exclusive": "349018493648",
+    "inclusive_last_lower_member": "349018493647"
+  },
+  "final_total_pair_count": "1416008996",
+  "last_global_lower_member": "349018493647",
+  "last_global_cumulative_count": "1416008996",
+  "previous_global_lower_member": "349018493563",
+  "previous_global_cumulative_count": "1416008995",
+  "final_generator_chunk": {
+    "chunk_id": "2600",
+    "L": "348966092802",
+    "R": "349018493648",
+    "prime_generation_stop": "349018493653"
+  },
+  "final_audit_block": {
+    "block_id": "20803",
+    "a": "349016424450",
+    "b_exclusive": "349018493648"
+  },
+  "source_parameter_identity": {
+    "enumerator_source_fnv1a64": "4579211256826983905",
+    "execution_parameters_fnv1a64": "7474221334306835076",
+    "tool_versions_fnv1a64": "14682077283679734775",
+    "c6_certificate_fnv1a64": "10414932102875500293",
+    "c6_lower_endpoint": {
+      "numerator": "199521666075239595394029",
+      "exponent2": "-76"
+    },
+    "dependency_identity": "primesieve=12.15@4f85384851da23c36c01ec01ef85b5d9d246e556;flint=3.6.0@8d5454b96761fafe4d5a9da76a369a602f500f49;mpfr=4.2.2;gmp=6.3.0"
+  },
+  "enumeration_metrics": {
+    "numeric_span": "349018493646",
+    "generated_prime_count": "13667881093",
+    "completed_chunks": "2601",
+    "completed_blocks": "20804",
+    "full_pass_wall_seconds": "1690.319868",
+    "full_pass_cpu_seconds": "1684.685465",
+    "peak_rss_bytes": "79609856",
+    "restart_count": "0",
+    "resumed_checkpoint_count": "0",
+    "checkpoint_disk_bytes": "4879488"
+  }
+}

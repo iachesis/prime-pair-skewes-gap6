@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this work if you use the proof or the data."
+type: software
+title: "The first Hardy–Littlewood discrepancy crossing for prime pairs at gap six"
+authors:
+  - family-names: Ozeran
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0007-6054-4228"
+    email: "oleksandr.ozeran@gmail.com"
+doi: "10.5281/zenodo.25645790"
+license:
+  - BSD-3-Clause
+  - CC-BY-4.0
+  - Apache-2.0
+abstract: >-
+  This package includes the Lean proof, numerical programs and data
+  for prime pairs at distance six.

@@ -1,0 +1,86 @@
+{
+  "schema": "audit-002-e1-c6-crosscheck-v1",
+  "status": "PASS",
+  "normalization": "C6 = 4 * Ctp",
+  "parameters": {
+    "K": 72,
+    "T": 128,
+    "mpfr_precision_bits": 256
+  },
+  "dependency_identities": {
+    "mpfr": {
+      "version": "4.2.2",
+      "archive_sha256": "b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01"
+    },
+    "gmp": {
+      "version": "6.3.0",
+      "archive_sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+    }
+  },
+  "outer_tail_enclosure": {
+    "lower": {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    "upper_rational": {
+      "numerator": "29514790517935282585600",
+      "denominator": "4933719500341679196192992384575208379"
+    }
+  },
+  "aggregate_inner_tail_enclosure": {
+    "lower": {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    "upper_rational": {
+      "numerator": "227472881875524163743291904974499777977178617530562321259130973978203518309541181436671810231214638224283684869373280050907191508681324394037707382310084329342832525710114292018266737871884478789624566159743843128363471769403328139715559698019658314369568340378810558093878409076319788802874246293514176046613146917247322375225628972677385593384395588574003049190534155620928474056317958768147659295021594528302280204694467062022142964740372954470803584795301111717927841511975548449658767195439021005219932879253287429",
+      "denominator": "547216392750349249036595660733550658456792327846123803232829330326445775575830525358664955082948390351664973975647260107388152260459358399922325489826209597704877454476879586969315805335249129700290842588164696234843819290045904976774925782710937437615540194193689995163760053803563158463436498733686605894677117489573782654258816039923020376511088924757600722606415876202751178976340277491528353016935911830065743548870969254823915809451341499390866747927992628576362385213211295455482986785591081932884260193333855508172653488985079808000"
+    }
+  },
+  "C6_enclosure": {
+    "lower": {
+      "numerator": "76441515891609393007103156015808876519684887139779766593588470860839543182757",
+      "exponent2": "-254"
+    },
+    "upper": {
+      "numerator": "76441515891609850300153927589374165823542505126469484594038148674744381233716",
+      "exponent2": "-254"
+    },
+    "width": {
+      "numerator": "457293050771573565289303857617986689718000449677813904838050959",
+      "exponent2": "-254"
+    }
+  },
+  "width_le_2^-40": true,
+  "overlap_with_arb": true,
+  "arb_mpfr_overlap_intersection": {
+    "lower": {
+      "numerator": "76441515891609393007103156015808876519684887139779766593588470860839543182757",
+      "exponent2": "-254"
+    },
+    "upper": {
+      "numerator": "76441515891609850300153927589374165823542505126469484594038148674744381233716",
+      "exponent2": "-254"
+    }
+  },
+  "self_tests": {
+    "mobius_values": true,
+    "M_k_schedule": true,
+    "zeta_minus_one_positive": true,
+    "ordered_mpfr_directed_intervals": true,
+    "exact_dyadic_ordering": true,
+    "increased_precision_overlap": true,
+    "final_arb_mpfr_overlap": true
+  },
+  "source_identity": {
+    "source_path": "evidence/audit-002/src/certify_c6_mpfr.cpp",
+    "implementation": "fresh E1 MPFR directed-rounding implementation; independent of Arb computation",
+    "arb_input": "exact C6 endpoints read only for overlap checking",
+    "reproduction_command": "clang++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -I.build/audit-002/install/mpfr/include -I.build/audit-002/install/gmp/include evidence/audit-002/src/certify_c6_mpfr.cpp -L.build/audit-002/install/mpfr/lib -L.build/audit-002/install/gmp/lib -lmpfr -lgmp -lm -o .build/audit-002/bin/certify_c6_mpfr && .build/audit-002/bin/certify_c6_mpfr",
+    "historical_decimal_consumed": false,
+    "historical_code_consumed": false
+  },
+  "historical_decimal_consumed": false,
+  "historical_code_consumed": false,
+  "arb_certificate_path": "evidence/audit-002/data/C6_CERTIFICATE.json"
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "gap6-audit002-public-tool-versions-v1",
+  "projection_note": "Public projection of the accepted E0 tool record. Local build flags, machine/runtime paths, host hardware details, and API smoke qualification are omitted.",
+  "capture_date": "2026-09-01",
+  "compiler": {
+    "name": "Apple Clang",
+    "version": "21.0.0",
+    "clang_revision": "clang-2100.1.1.101",
+    "target": "arm64-apple-darwin25.6.0",
+    "cxx_standard": "C++17",
+    "cmake": "4.4.2",
+    "make": "3.81"
+  },
+  "dependencies": {
+    "primesieve": {
+      "version": "12.15",
+      "release_tag": "v12.15",
+      "commit": "4f85384851da23c36c01ec01ef85b5d9d246e556",
+      "git_tree": "3e5993ce132d72f571e32d6f9c9a0d9287e546dc",
+      "source": "https://github.com/kimwalisch/primesieve.git",
+      "git_archive_tar_stream_sha256": "8d9aec950dc9c5d13b3b7c8aa7b744131c8aa66b0cf7c7fc1a2e12fd23703959"
+    },
+    "flint": {
+      "version": "3.6.0",
+      "release_tag": "v3.6.0",
+      "commit": "8d5454b96761fafe4d5a9da76a369a602f500f49",
+      "git_tree": "18d57417a96227b27dd5336881403dee6fdc851b",
+      "source": "https://github.com/flintlib/flint.git",
+      "release_archive": "flint-3.6.0.tar.gz",
+      "release_archive_sha256": "b95e2c7792f5eea4a1c8d2d42c4098434756832e57a094b295eb5dfdc9b4c36b"
+    },
+    "mpfr": {
+      "version": "4.2.2",
+      "source": "https://www.mpfr.org/mpfr-4.2.2/mpfr-4.2.2.tar.xz",
+      "release_archive": "mpfr-4.2.2.tar.xz",
+      "release_archive_sha256": "b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01"
+    },
+    "gmp": {
+      "version": "6.3.0",
+      "source": "https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz",
+      "release_archive": "gmp-6.3.0.tar.xz",
+      "release_archive_sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
+    }
+  },
+  "source_record": {
+    "original_sha256": "6d2cb52a9547c92b68fba6e7af37d65b4efef353379ca26f3f10b7051d88f701",
+    "original_fnv1a64": "14682077283679734775"
+  }
+}
